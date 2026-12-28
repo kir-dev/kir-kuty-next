@@ -10,7 +10,7 @@ const nextConfig = {
         ],
     },
     experimental: {
-        serverComponentsExternalPackages: ['puppeteer-core', 'looks-same'],
+        serverExternalPackages: ['puppeteer-core', 'looks-same'],
     }
 }
 
