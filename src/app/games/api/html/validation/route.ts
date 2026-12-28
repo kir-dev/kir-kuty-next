@@ -47,5 +47,11 @@ async function arePagesSimilar(actual: string, expected: string): Promise<boolea
 
 async function createHtmlPageScreenshot(page: Page, html: string): Promise<Buffer> {
     await page.setContent(html)
-    return page.screenshot({ encoding: 'binary', type: 'png', optimizeForSpeed: true })
+
+    const screenshot = await page.screenshot({
+        type: 'png',
+        optimizeForSpeed: true,
+    })
+
+    return Buffer.from(screenshot)
 }

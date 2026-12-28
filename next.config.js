@@ -9,9 +9,8 @@ const nextConfig = {
             },
         ],
     },
-    experimental: {
-        serverExternalPackages: ['puppeteer-core', 'looks-same'],
-    }
+    serverExternalPackages: ['puppeteer-core', 'looks-same'],
+
 }
 
 module.exports = nextConfig
